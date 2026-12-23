@@ -25890,3 +25890,20 @@ button:active:not(:disabled),
     gap: 6px !important;
   }
 }
+
+/* ==========================================================================
+   RESPONSIVE PRODUCT GRID (TABLET & MOBILE)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .product-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+}
