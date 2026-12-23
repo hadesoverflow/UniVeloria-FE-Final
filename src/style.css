@@ -25907,3 +25907,10 @@ button:active:not(:disabled),
     gap: 14px !important;
   }
 }
+
+/* ==========================================================================
+   HIDE FAINT BACKGROUND OVERLAYS
+   ========================================================================== */
+.contact-page-view .contact-section:before {
+  display: none !important;
+}
