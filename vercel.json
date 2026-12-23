@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "http://14.225.222.209/api/$1"
+    },
+    {
+      "source": "/uploads/(.*)",
+      "destination": "http://14.225.222.209/uploads/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
