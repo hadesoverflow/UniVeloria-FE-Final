@@ -25914,3 +25914,9 @@ button:active:not(:disabled),
 .contact-page-view .contact-section:before {
   display: none !important;
 }
+
+.contact-page-view .ai-photo,
+.contact-page-view .ai-overlay,
+.ai-banner .ai-photo {
+  display: none !important;
+}
