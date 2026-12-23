@@ -25920,3 +25920,9 @@ button:active:not(:disabled),
 .ai-banner .ai-photo {
   display: none !important;
 }
+
+.contact-page-view .ai-banner,
+.ai-banner {
+  background: rgba(248, 243, 235, 0.55) !important;
+  backdrop-filter: blur(6px);
+}
