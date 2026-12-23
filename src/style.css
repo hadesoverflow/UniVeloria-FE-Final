@@ -25923,6 +25923,6 @@ button:active:not(:disabled),
 
 .contact-page-view .ai-banner,
 .ai-banner {
-  background: rgba(248, 243, 235, 0.55) !important;
+  background: rgba(255, 255, 255, 0.65) !important;
   backdrop-filter: blur(6px);
 }
